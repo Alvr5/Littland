@@ -71,7 +71,7 @@
 <script>
 // CONFIG
 const frameCount = 71;
-const currentFrame = i => `./imagenes/${(i + 3).toString().padStart(4, '0')}.png`;
+const currentFrame = i => `${(i + 3).toString().padStart(4, '0')}.png`;
 
 const canvas = document.getElementById("hero-canvas");
 const ctx = canvas.getContext("2d");
